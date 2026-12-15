@@ -1,0 +1,28 @@
+[package]
+name = "atlas-partition-fuzz"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+atlas-partition = { path = ".." }
+atlas-fs-core = { version = "26.1.1-a", path = "../../atlas-fs-core" }
+
+# Keeps the fuzz crate out of the library's own build.
+[workspace]
+members = ["."]
+
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "read"
+path = "fuzz_targets/read.rs"
+test = false
+doc = false
+bench = false
