@@ -109,7 +109,7 @@ Made by Julian A. Loy · [julianloy.com](https://julianloy.com) · [Documentatio
 
 | Feature | Read | Write |
 |---|---|---|
-| Browse | implemented: damage is reported, not hidden | - |
+| Browse | generated images (`doc:tools/y5/diff-check.sh`): MBR (sfdisk) and GPT (sgdisk) with a FAT volume read through the map; Apple Partition Map is read, not differentially checked; damage is reported, not hidden | - |
 | Hybrid and protective maps | implemented | - |
 
 Limits and unsupported features:
