@@ -435,3 +435,6 @@ mod tests {
         assert_eq!(slice.len(), map.partitions[0].len);
     }
 }
+
+mod capabilities;
+pub use capabilities::CAPABILITIES;

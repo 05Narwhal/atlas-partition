@@ -102,3 +102,17 @@ Licensed under either of Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-A
 | [`atlas-bitlocker`](https://github.com/05Narwhal/atlas-bitlocker) | Read BitLocker encrypted volumes: FVE metadata, password and recovery-password unlock, AES-XTS and AES-CBC sector decryption |
 
 Made by Julian A. Loy · [julianloy.com](https://julianloy.com) · [Documentation](https://disk-atlas.julianloy.com/docs)
+## Capabilities
+
+<!-- capabilities:partition -->
+**GPT, MBR and Apple Partition Map** (partition map)
+
+| Feature | Read | Write |
+|---|---|---|
+| Browse | implemented: damage is reported, not hidden | - |
+| Hybrid and protective maps | implemented | - |
+
+Limits and unsupported features:
+
+- Writing partition tables is general disk management and is out of Y5 (P4).
+<!-- /capabilities:partition -->
