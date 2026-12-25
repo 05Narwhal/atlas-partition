@@ -114,5 +114,5 @@ Made by Julian A. Loy · [julianloy.com](https://julianloy.com) · [Documentatio
 
 Limits and unsupported features:
 
-- Writing partition tables is general disk management and is out of Y5 (P4).
+- Writing partition tables is general disk management and is not part of this crate: it is general disk management.
 <!-- /capabilities:partition -->

@@ -21,4 +21,4 @@ pub const CAPABILITIES: &[Capabilities] = &[Capabilities::new(
     PARTITION_WRITE,
 )
 .crate_name("atlas-partition")
-.limits(&["Writing partition tables is general disk management and is out of Y5 (P4)."])];
+.limits(&["Writing partition tables is general disk management and is not part of this crate: it is general disk management."])];
