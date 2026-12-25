@@ -25,7 +25,7 @@
 //! # Ok(())
 //! # }
 //! ```
-
+#![doc = include_str!("../docs/guide.md")]
 #![forbid(unsafe_code)]
 // On-disk bytes are hostile. These lints make the usual ways of trusting
 // them (unchecked indexing, arithmetic and casts, panicking shortcuts) fail
@@ -80,7 +80,10 @@ pub enum Scheme {
 /// A GUID in its on-disk byte order (the first three fields little-endian,
 /// as GPT stores them).
 #[derive(Clone, Copy, PartialEq, Eq, Hash)]
-pub struct Guid(pub [u8; 16]);
+pub struct Guid(
+    /// The 16 bytes as they are on disk.
+    pub [u8; 16],
+);
 
 impl Guid {
     /// Builds a GUID from the fields of its text form
@@ -181,8 +184,8 @@ pub enum PartitionType {
     Apm(String),
 }
 
-/// What a partition's type suggests it contains. Only a hint: the probe
-/// registry looks at the contents before anything is mounted.
+/// What a partition's type suggests it contains. Only a hint: look at the
+/// contents before mounting anything.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 #[non_exhaustive]
 pub enum TypeHint {

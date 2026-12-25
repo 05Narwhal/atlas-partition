@@ -51,7 +51,7 @@ The `gpt`, `mbr` and `apm` modules expose each reader separately when you alread
 
 ## Feature flags
 
-- `test-util`: exposes the synthetic test image builders and fuzz seed inputs this crate's own tests use, for tests of crates built on it. It is not part of the stable API.
+- `test-util`: exposes the synthetic test image builders this crate's own tests use, for tests of crates built on it. It is not part of the stable API.
 
 ## Install
 
